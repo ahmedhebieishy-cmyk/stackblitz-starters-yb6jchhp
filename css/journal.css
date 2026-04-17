@@ -1,0 +1,116 @@
+#journal-icon {
+	.in {
+		fill:#1076FF;
+	}
+}
+
+#Journal {
+	--accent-color: #1076FF;
+	background-color: var(--accent-color);
+	background-image: url(../img/paper.jpg);
+	background-size: contain;
+	background-blend-mode: multiply;
+
+	main {
+		// background-color: #fff;
+		// background-image:radial-gradient(
+		// 	farthest-corner at 0 0,
+		// 	oklch(1 0 0 / 0.6) 35% 25%,
+		// 	oklch(1 0 0 / 0.8)),
+		// 	url(../img/paper.jpg);
+		/// background-size: contain;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		padding: max(1cqi, 1cqb) 2cqw 0;
+
+		.title img {
+			padding: 0.2cqh;
+		}
+		.wrap {
+			writing-mode: horizontal-tb;
+
+			header {
+				background-color: var(--accent-color);
+				background-image: url(../img/paper.jpg);
+				background-blend-mode: multiply;
+
+				padding: 0.2cqh 1cqw;
+				color: #fff;
+				font-size: 2.7cqh;
+				font-weight: 700;
+				border-radius: 1cqh;
+				line-height: 5.4cqh;
+
+				display: none;
+			}
+			ul {
+				mask-image: linear-gradient(to left, transparent 1%, black 10%);
+			}
+			#recent_played {
+				ul {
+					gap:1cqw;
+					display: flex;
+					padding: 2cqb 0;
+					padding-left: 1cqw;
+
+					li {
+						width: 20cqw;
+						background-color: #fff;
+						border: 0.65cqh solid #fff;
+						border-image-source: url(../img/stamp.svg);
+						border-image-outset: 0.55cqh;
+						border-image-slice: 45;
+						border-image-repeat: round;
+						filter: drop-shadow(0 0 0.1cqh oklch(0 0 0 / 0.3));
+
+						img {
+							width: 100%;
+							display: block;
+						}
+						p {
+							margin: 0;
+							line-height: 3.5cqh;
+						}
+					}
+				}
+			}
+			#recent_screenshots {
+
+				ul {
+					gap:1cqw;
+					display: flex;
+					padding: 2cqb 0;
+					overflow-x: hidden;
+					padding-left: 1cqw;
+
+					li {
+						background-color: #f3f3f3;
+						background-image: radial-gradient(circle at 100% 100%, oklch(1 0 0 / 0.35) 36%, transparent 50%);
+						padding: 1cqh;
+						box-shadow: 0 0 1cqh oklch(0 0 0 / 0.3);
+						position: relative;
+						flex-basis: 25%;
+						flex-shrink: 0;
+
+						&::after {
+							position: absolute;
+							top:0;
+							left:0;
+							width:100%;
+							height:100%;
+							content: "";
+							background-image: radial-gradient(circle at 100% 100%, oklch(1 0 0 / 0.3) 30%, transparent 60%);
+						}
+
+						img {
+							width: 100%;
+							display: block;
+						}
+					}
+				}
+			}
+		}
+
+	}
+}

@@ -1,0 +1,11 @@
+<svg viewBox="0 0 178.49681 137.96182" xmlns="http://www.w3.org/2000/svg">
+	<g fill="#fff">
+		<circle id="a" cx="87.5" cy="61.49" r="31.636072" />
+		<use href="#a" x="-87.8"/>
+		<use href="#a" x="-51.4" y="-62"/>
+		<use href="#a" x="50.4"  y="-62"/>
+		<use href="#a" x="90.6" />
+		<use href="#a" x="50.7" y="72" />
+		<use href="#a" x="-51" y="72" />
+	</g>
+</svg>

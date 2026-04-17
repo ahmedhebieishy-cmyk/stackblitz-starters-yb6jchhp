@@ -1,0 +1,16 @@
+#eshop-icon {
+	.in {
+		fill:#f1ad19;
+	}
+}
+
+#eShop {
+	background-color: #e0a017;
+
+	main {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		padding: max(1cqi, 1cqb) 2cqw 0;
+	}
+}
